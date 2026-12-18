@@ -5,3 +5,4 @@ nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0 20px;border-bottom:1px s
 .yt svg{width:34px;height:24px}
 .box{border:1px solid #333;border-radius:10px;padding:16px 20px;margin:20px 0}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid #333;font-size:14px;color:#aaa}
+@media print{body{background:#fff;color:#111}h1,h2,a{color:#b00}nav{border-color:#ccc}footer{color:#555;border-color:#ccc}}
